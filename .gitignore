@@ -1,0 +1,17 @@
+# secrets and private notes
+*.key
+*.pem
+id_rsa*
+*.env
+.env*
+secrets/
+private-notes.md
+*-real.*
+
+# raw screenshots and photos (publish only cropped copies)
+screenshots-raw/
+*.heic
+
+# OS and editor
+.DS_Store
+.vscode/
